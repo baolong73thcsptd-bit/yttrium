@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yttrium (Y) - Nguyên Tố Số 39 | Bách Khoa Khoa Học</title>
+<style>
+  :root {
+    --bg-main: #060a14;
+    --bg-card: #0c1324;
+    --bg-card-alt: #090e1c;
+    --border-subtle: rgba(148, 163, 184, 0.16);
+    --text-main: #e2e8f0;
+    --text-muted: #94a3b8;
+    --accent-ruby: #f43f5e;
+    --accent-ruby-soft: rgba(244, 63, 94, 0.14);
+    --accent-silver: #38bdf8;
+    --accent-silver-soft: rgba(56, 189, 248, 0.14);
+    --accent-emerald: #10b981;
+    --radius-lg: 1.25rem;
+    --radius-md: 0.85rem;
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(244, 63, 94, 0.09), transparent 34%),
+      radial-gradient(circle at 88% 35%, rgba(56, 189, 248, 0.08), transparent 36%),
+      radial-gradient(circle at 45% 92%, rgba(244, 63, 94, 0.05), transparent 35%);
+  }
+
+  /* Bố cục chung */
+  .container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+
+  section {
+    padding: 3.5rem 0;
+    scroll-margin-top: 4.5rem;
+  }
+
+  /* Thanh điều hướng */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(6, 10, 20, 0.86);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-subtle);
+  }
+
+  .nav-inner {
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: #fff;
+  }
+
+  .brand-badge {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 0.65rem;
+    background: linear-gradient(135deg, var(--accent-ruby), var(--accent-silver));
+    padding: 1.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .brand-badge-inner {
+    width: 100%;
+    height: 100%;
+    background: var(--bg-main);
+    border-radius: 0.56rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-mono);
+    line-height: 1.05;
+  }
+
+  .brand-badge-inner span:first-child {
+    font-size: 0.6rem;
+    color: var(--accent-ruby);
+    font-weight: 700;
+  }
+
+  .brand-badge-inner span:last-child {
+    font-size: 0.92rem;
+    font-weight: 800;
+    color: #fff;
+  }
+
+  .brand-title {
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: -0.02em;
+  }
+
+  .brand-sub {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--accent-silver);
+    margin-left: 0.35rem;
+  }
+
+  nav.desktop-nav {
+    display: flex;
+    gap: 1.4rem;
+  }
+
+  nav.desktop-nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+
+  nav.desktop-nav a:hover {
+    color: #fff;
+  }
+
+  .menu-toggle {
+    display: none;
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid var(--border-subtle);
+    color: #fff;
+    padding: 0.5rem 0.7rem;
+    border-radius: 0.6rem;
+    cursor: pointer;
+    font-size: 1.1rem;
+  }
+
+  .mobile-nav {
+    display: none;
+    flex-direction: column;
+    background: var(--bg-card);
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 0.75rem 1.25rem 1rem;
+    gap: 0.4rem;
+  }
+
+  .mobile-nav.open {
+    display: flex;
+  }
+
+  .mobile-nav a {
+    color: var(--text-main);
+    text-decoration: none;
+    padding: 0.55rem 0.75rem;
+    border-radius: 0.5rem;
+    font-size: 0.92rem;
+  }
+
+  .mobile-nav a:hover {
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  /* Phần Hero */
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 0.9fr;
+    gap: 2.5rem;
+    align-items: center;
+    margin-bottom: 2.5rem;
+  }
+
+  .pill-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.85rem;
+    border-radius: 999px;
+    background: var(--accent-ruby-soft);
+    border: 1px solid rgba(244, 63, 94, 0.35);
+    color: #fda4af;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.1rem;
+  }
+
+  .dot-pulse {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--accent-ruby);
+    box-shadow: 0 0 8px var(--accent-ruby);
+  }
+
+  h1 {
+    font-size: clamp(2.3rem, 5vw, 3.6rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    color: #fff;
+    margin-bottom: 1.1rem;
+  }
+
+  .gradient-text {
+    background: linear-gradient(90deg, #fb7185, #38bdf8, #e2e8f0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero-desc {
+    color: #cbd5e1;
+    font-size: 1.02rem;
+    margin-bottom: 1.6rem;
+    max-width: 60ch;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.72rem 1.25rem;
+    border-radius: 0.75rem;
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent-ruby), #e11d48);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(244, 63, 94, 0.25);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px rgba(244, 63, 94, 0.35);
+  }
+
+  .btn-secondary {
+    background: var(--bg-card);
+    color: #fff;
+    border-color: var(--border-subtle);
+  }
+
+  .btn-secondary:hover {
+    background: #131d36;
+    border-color: rgba(56, 189, 248, 0.45);
+  }
+
+  /* Thẻ Ô nguyên tố tuần hoàn */
+  .element-tile {
+    position: relative;
+    background: linear-gradient(155deg, #101930, #070b16);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    border: 1.5px solid rgba(56, 189, 248, 0.35);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    max-width: 340px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .tile-top {
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--font-mono);
+  }
+
+  .tile-label {
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    display: block;
+  }
+
+  .tile-z {
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--accent-ruby);
+    line-height: 1.1;
+  }
+
+  .tile-mass {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #f8fafc;
+  }
+
+  .tile-center {
+    text-align: center;
+    margin: 1.5rem 0;
+  }
+
+  .tile-symbol {
+    font-size: 5rem;
+    font-weight: 900;
+    line-height: 1;
+    background: linear-gradient(180deg, #ffffff 15%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .tile-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+    margin-top: 0.35rem;
+  }
+
+  .tile-group {
+    font-size: 0.78rem;
+    color: var(--accent-silver);
+    margin-top: 0.2rem;
+  }
+
+  .tile-specs {
+    border-top: 1px solid var(--border-subtle);
+    padding-top: 0.9rem;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .tile-row {
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-muted);
+  }
+
+  .tile-row strong {
+    color: #f1f5f9;
+    font-weight: 600;
+  }
+
+  /* Lưới 4 thông số nhanh */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+
+  .stat-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1.15rem;
+  }
+
+  .stat-title {
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .stat-val {
+    font-family: var(--font-mono);
+    font-size: 1.45rem;
+    font-weight: 700;
+    margin: 0.3rem 0;
+    color: #fff;
+  }
+
+  .stat-note {
+    font-size: 0.75rem;
+    color: #64748b;
+  }
+
+  /* Khung thẻ lớn (Mô hình & Mô phỏng) */
+  .panel-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  }
+
+  .panel-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent-ruby);
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+
+  h2 {
+    font-size: clamp(1.45rem, 3vw, 1.95rem);
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: -0.02em;
+  }
+
+  .section-sub {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    max-width: 64ch;
+    margin-top: 0.35rem;
+  }
+
+  /* Thanh điều khiển Canvas */
+  .controls-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  .seg-group {
+    display: inline-flex;
+    background: var(--bg-main);
+    padding: 0.25rem;
+    border-radius: 0.65rem;
+    border: 1px solid var(--border-subtle);
+  }
+
+  .ctrl-btn {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.42rem 0.8rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .ctrl-btn.active {
+    background: var(--accent-silver);
+    color: #060a14;
+    font-weight: 700;
+  }
+
+  .action-btn {
+    background: #131c33;
+    border: 1px solid var(--border-subtle);
+    color: #e2e8f0;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.48rem 0.85rem;
+    border-radius: 0.6rem;
+    cursor: pointer;
+    transition: background 0.15s;
+  }
+
+  .action-btn:hover {
+    background: #1c2947;
+  }
+
+  /* Bố cục Mô hình nguyên tử */
+  .atom-layout {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+  .canvas-wrap {
+    position: relative;
+    background: var(--bg-main);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    height: 410px;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  canvas#y-atom-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: grab;
+  }
+
+  canvas#y-atom-canvas:active {
+    cursor: grabbing;
+  }
+
+  .canvas-hud-top, .canvas-hud-bottom {
+    position: absolute;
+    left: 0.75rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    pointer-events: none;
+  }
+
+  .canvas-hud-top {
+    top: 0.75rem;
+  }
+
+  .canvas-hud-bottom {
+    bottom: 0.75rem;
+    background: rgba(12, 19, 36, 0.86);
+    padding: 0.35rem 0.7rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--border-subtle);
+    font-size: 0.72rem;
+    color: #cbd5e1;
+  }
+
+  .hud-pill {
+    background: rgba(12, 19, 36, 0.86);
+    border: 1px solid var(--border-subtle);
+    padding: 0.28rem 0.65rem;
+    border-radius: 0.5rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: #e2e8f0;
+  }
+
+  .legend-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 4px;
+  }
+
+  .zoom-controls {
+    position: absolute;
+    right: 0.75rem;
+    bottom: 0.75rem;
+    display: flex;
+    gap: 0.35rem;
+  }
+
+  .zoom-btn {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 0.5rem;
+    background: rgba(12, 19, 36, 0.9);
+    border: 1px solid var(--border-subtle);
+    color: #fff;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .zoom-btn:hover {
+    background: #1e293b;
+  }
+
+  /* Danh sách lớp vỏ K, L, M, N, O */
+  .shells-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .shells-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.2rem;
+  }
+
+  .shells-top h3 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #fff;
+  }
+
+  .shell-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.6rem 0.85rem;
+    background: var(--bg-main);
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.7rem;
+    color: var(--text-main);
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.15s;
+  }
+
+  .shell-btn:hover {
+    background: #111a30;
+  }
+
+  .shell-btn.selected {
+    border-color: var(--accent-ruby);
+    background: rgba(244, 63, 94, 0.12);
+  }
+
+  .shell-left {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .shell-badge {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 0.45rem;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.78rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .shell-name {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .shell-sub {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+
+  .shell-count {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
+  .shell-info-box {
+    margin-top: 0.35rem;
+    padding: 0.8rem;
+    border-radius: 0.7rem;
+    background: var(--bg-main);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.78rem;
+    color: #cbd5e1;
+  }
+
+  /* Mô phỏng Huỳnh quang Đỏ & Laser Nd:YAG */
+  .sim-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.75rem;
+    align-items: center;
+  }
+
+  .phosphor-stage {
+    position: relative;
+    background: #04070f;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 260px;
+    overflow: hidden;
+  }
+
+  .emitter-core {
+    width: 135px;
+    height: 135px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #334155 0%, #0f172a 75%);
+    border: 2px solid rgba(255, 255, 255, 0.18);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: all 0.2s ease;
+    position: relative;
+    z-index: 2;
+  }
+
+  .laser-beam {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+  }
+
+  .slider-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+  }
+
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--accent-ruby);
+    cursor: pointer;
+    height: 8px;
+  }
+
+  /* Lưới 3 cột Tính chất */
+  .cards-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+  }
+
+  .info-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .info-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #fff;
+  }
+
+  .info-card p {
+    font-size: 0.88rem;
+    color: #cbd5e1;
+  }
+
+  .badge-chip {
+    display: inline-block;
+    width: fit-content;
+    padding: 0.22rem 0.6rem;
+    border-radius: 0.45rem;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 700;
+  }
+
+  /* Lưới Ứng dụng & Bộ lọc */
+  .filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .filter-btn {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-muted);
+    padding: 0.48rem 0.9rem;
+    border-radius: 0.65rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .filter-btn.active {
+    background: var(--accent-ruby);
+    border-color: var(--accent-ruby);
+    color: #fff;
+  }
+
+  .apps-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+  }
+
+  .app-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.9rem;
+  }
+
+  .app-card.hidden {
+    display: none;
+  }
+
+  .app-foot {
+    border-top: 1px solid var(--border-subtle);
+    padding-top: 0.7rem;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+  }
+
+  /* Dòng thời gian Ytterby */
+  .timeline {
+    border-left: 2px solid rgba(56, 189, 248, 0.3);
+    margin-left: 0.75rem;
+    padding-left: 1.65rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+    margin-top: 1.5rem;
+  }
+
+  .tl-item {
+    position: relative;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1.3rem;
+  }
+
+  .tl-dot {
+    position: absolute;
+    left: -2.18rem;
+    top: 1.45rem;
+    width: 0.85rem;
+    height: 0.85rem;
+    border-radius: 50%;
+    background: var(--accent-ruby);
+    box-shadow: 0 0 0 4px var(--bg-main);
+  }
+
+  .tl-year {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--accent-silver);
+  }
+
+  footer {
+    border-top: 1px solid var(--border-subtle);
+    padding: 2rem 0;
+    margin-top: 3rem;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+  }
+
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  /* Responsive cho Tablet & Mobile */
+  @media (max-width: 920px) {
+    .hero-grid, .atom-layout, .sim-grid {
+      grid-template-columns: 1fr;
+    }
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .cards-3 {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  @media (max-width: 680px) {
+    nav.desktop-nav {
+      display: none;
+    }
+    .menu-toggle {
+      display: block;
+    }
+    .apps-grid {
+      grid-template-columns: 1fr;
+    }
+    .canvas-wrap {
+      height: 340px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- 1. HEADER ĐIỀU HƯỚNG -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#tong-quan" class="brand">
+        <div class="brand-badge">
+          <div class="brand-badge-inner">
+            <span>39</span>
+            <span>Y</span>
+          </div>
+        </div>
+        <div>
+          <span class="brand-title">Yttrium</span>
+          <span class="brand-sub">Y (39)</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#tong-quan">Tổng quan</a>
+        <a href="#mo-hinh-nguyen-tu">Mô hình nguyên tử</a>
+        <a href="#mo-phong-phat-quang">Phát quang & Laser</a>
+        <a href="#tinh-chat">Tính chất</a>
+        <a href="#ung-dung">Ứng dụng</a>
+        <a href="#lich-su">Lịch sử Ytterby</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menu-btn" aria-label="Mở menu">☰</button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav">
+      <a href="#tong-quan">Tổng quan nguyên tố</a>
+      <a href="#mo-hinh-nguyen-tu">Mô hình nguyên tử Y (3D/2D)</a>
+      <a href="#mo-phong-phat-quang">Phát quang đỏ Y₂O₃:Eu³⁺ & Laser</a>
+      <a href="#tinh-chat">Tính chất Vật lý & Hóa học</a>
+      <a href="#ung-dung">Ứng dụng thực tiễn</a>
+      <a href="#lich-su">Lịch sử khám phá Ytterby</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- 2. PHẦN HERO & THÔNG SỐ NHANH -->
+    <section id="tong-quan">
+      <div class="hero-grid">
+        <div>
+          <div class="pill-tag">
+            <span class="dot-pulse"></span>
+            Kim loại chuyển tiếp đất hiếm • Nhóm 3 • Chu kỳ 5
+          </div>
+          <h1>Yttrium <span class="gradient-text">(Y)</span></h1>
+          <p class="hero-desc">
+            Là kim loại chuyển tiếp ánh bạc mềm dẻo, thường được xếp cùng nhóm nguyên tố đất hiếm. Yttrium là chìa khóa tạo nên ánh sáng đỏ rực trên màn hình TV và đèn LED (<strong>Y₂O₃:Eu³⁺</strong>), tinh thể laser công suất cao (<strong>Nd:YAG</strong>) và vật liệu siêu dẫn nhiệt độ cao <strong>YBCO</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#mo-hinh-nguyen-tu" class="btn btn-primary">Xem Mô hình Nguyên tử</a>
+            <a href="#mo-phong-phat-quang" class="btn btn-secondary">Thử nghiệm Phát quang Đỏ</a>
+          </div>
+        </div>
+
+        <!-- Ô nguyên tố tuần hoàn Yttrium -->
+        <div class="element-tile">
+          <div class="tile-top">
+            <div>
+              <span class="tile-label">Số hiệu nguyên tử</span>
+              <span class="tile-z">39</span>
+            </div>
+            <div style="text-align:right">
+              <span class="tile-label">Nguyên tử khối</span>
+              <span class="tile-mass">88,906 u</span>
+            </div>
+          </div>
+
+          <div class="tile-center">
+            <div class="tile-symbol">Y</div>
+            <div class="tile-name">Yttrium</div>
+            <div class="tile-group">Nhóm 3 (IIIB) • Chu kỳ 5 • Đất hiếm</div>
+          </div>
+
+          <div class="tile-specs">
+            <div class="tile-row"><span>Cấu hình e:</span><strong>[Kr] 4d¹ 5s²</strong></div>
+            <div class="tile-row"><span>Lớp vỏ electron:</span><strong>2, 8, 18, 9, 2</strong></div>
+            <div class="tile-row"><span>Trạng thái (20°C):</span><strong style="color:#38bdf8">Rắn (Solid)</strong></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bảng thông số nhanh -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-title">Điểm nóng chảy</div>
+          <div class="stat-val" style="color:#fbbf24">1.526 °C</div>
+          <div class="stat-note">1.799 K • Kim loại chịu nhiệt</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">Điểm sôi</div>
+          <div class="stat-val" style="color:#fb7185">3.336 °C</div>
+          <div class="stat-note">3.609 K • Bay hơi ở nhiệt cao</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">Khối lượng riêng</div>
+          <div class="stat-val" style="color:#38bdf8">4,47 g/cm³</div>
+          <div class="stat-note">Tương đương Titan (4,51 g/cm³)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-title">Cấu trúc tinh thể</div>
+          <div class="stat-val" style="color:#34d399; font-size:1.2rem; padding-top:0.2rem">Lục giác xếp chặt</div>
+          <div class="stat-note">Ký hiệu: HCP • Độ âm điện 1,22</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MÔ HÌNH NGUYÊN TỬ YTTRIUM (89Y - Z = 39) -->
+    <section id="mo-hinh-nguyen-tu">
+      <div class="panel-box">
+        <div class="panel-header">
+          <div>
+            <span class="section-eyebrow">Trực quan hóa cấu trúc nguyên tử</span>
+            <h2>Mô hình Nguyên tử Yttrium (⁸⁹Y)</h2>
+            <p class="section-sub">
+              Đồng vị bền duy nhất trong tự nhiên <strong>⁸⁹Y</strong> (100%) có hạt nhân gồm <strong style="color:#fb7185">39 proton</strong> và <strong style="color:#38bdf8">50 neutron</strong>, cùng <strong style="color:#fda4af">39 electron</strong> quay trên 5 lớp vỏ (2, 8, 18, 9, 2).
+            </p>
+          </div>
+
+          <div class="controls-bar">
+            <div class="seg-group">
+              <button type="button" class="ctrl-btn active" id="btn-3d">Quỹ đạo 3D</button>
+              <button type="button" class="ctrl-btn" id="btn-2d">Sơ đồ Bohr 2D</button>
+            </div>
+            <button type="button" class="action-btn" id="btn-play">⏸ Tạm dừng</button>
+            <button type="button" class="action-btn" id="btn-reset">Đặt lại</button>
+          </div>
+        </div>
+
+        <div class="atom-layout">
+          <div class="canvas-wrap">
+            <canvas id="y-atom-canvas"></canvas>
+
+            <div class="canvas-hud-top">
+              <span class="hud-pill">⁸⁹Y • Z = 39 • A = 89</span>
+              <span class="hud-pill" id="mode-badge" style="color:#38bdf8">Quỹ đạo 3D • Kéo để xoay</span>
+            </div>
+
+            <div class="canvas-hud-bottom">
+              <span><i class="legend-dot" style="background:#f43f5e"></i>39 Proton</span>
+              <span style="margin-left:8px"><i class="legend-dot" style="background:#38bdf8"></i>50 Neutron</span>
+              <span style="margin-left:8px"><i class="legend-dot" style="background:#fda4af"></i>39 Electron</span>
+            </div>
+
+            <div class="zoom-controls">
+              <button type="button" class="zoom-btn" id="zoom-out" aria-label="Thu nhỏ">−</button>
+              <button type="button" class="zoom-btn" id="zoom-in" aria-label="Phóng to">+</button>
+            </div>
+          </div>
+
+          <div class="shells-panel">
+            <div class="shells-top">
+              <h3>5 Lớp vỏ Electron (39 e⁻)</h3>
+              <button type="button" class="action-btn" id="btn-all-shells" style="padding:0.25rem 0.6rem; font-size:0.72rem">Tất cả</button>
+            </div>
+
+            <button type="button" class="shell-btn" data-shell="0">
+              <div class="shell-left">
+                <span class="shell-badge" style="background:rgba(56,189,248,0.18); color:#38bdf8">K</span>
+                <div>
+                  <div class="shell-name">Lớp K (n = 1)</div>
+                  <div class="shell-sub">1s²</div>
+                </div>
+              </div>
+              <span class="shell-count" style="color:#38bdf8">2 e⁻</span>
+            </button>
+
+            <button type="button" class="shell-btn" data-shell="1">
+              <div class="shell-left">
+                <span class="shell-badge" style="background:rgba(129,140,248,0.18); color:#818cf8">L</span>
+                <div>
+                  <div class="shell-name">Lớp L (n = 2)</div>
+                  <div class="shell-sub">2s² 2p⁶</div>
+                </div>
+              </div>
+              <span class="shell-count" style="color:#818cf8">8 e⁻</span>
+            </button>
+
+            <button type="button" class="shell-btn" data-shell="2">
+              <div class="shell-left">
+                <span class="shell-badge" style="background:rgba(192,132,252,0.18); color:#c084fc">M</span>
+                <div>
+                  <div class="shell-name">Lớp M (n = 3)</div>
+                  <div class="shell-sub">3s² 3p⁶ 3d¹⁰</div>
+                </div>
+              </div>
+              <span class="shell-count" style="color:#c084fc">18 e⁻</span>
+            </button>
+
+            <button type="button" class="shell-btn" data-shell="3">
+              <div class="shell-left">
+                <span class="shell-badge" style="background:rgba(244,63,94,0.18); color:#fb7185">N</span>
+                <div>
+                  <div class="shell-name">Lớp N (n = 4)</div>
+                  <div class="shell-sub">4s² 4p⁶ 4d¹</div>
+                </div>
+              </div>
+              <span class="shell-count" style="color:#fb7185">9 e⁻</span>
+            </button>
+
+            <button type="button" class="shell-btn" data-shell="4">
+              <div class="shell-left">
+                <span class="shell-badge" style="background:rgba(251,191,36,0.18); color:#fbbf24">O</span>
+                <div>
+                  <div class="shell-name">Lớp O • Hóa trị (n = 5)</div>
+                  <div class="shell-sub">5s²</div>
+                </div>
+              </div>
+              <span class="shell-count" style="color:#fbbf24">2 e⁻</span>
+            </button>
+
+            <div class="shell-info-box" id="shell-detail">
+              <strong style="color:#fb7185">Hóa trị đặc trưng +3:</strong> Yttrium dễ dàng nhường 3 electron hóa trị (2e ở <code>5s²</code> và 1e ở <code>4d¹</code>) để tạo ion <strong>Y³⁺</strong> bền vững. Nhấp từng lớp K, L, M, N, O để làm nổi bật quỹ đạo.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TRÌNH MÔ PHỎNG PHÁT QUANG ĐỎ Y2O3:Eu3+ & LASER Nd:YAG -->
+    <section id="mo-phong-phat-quang">
+      <div class="panel-box">
+        <div class="panel-header">
+          <div>
+            <span class="section-eyebrow">Thí nghiệm Quang học & Lượng tử</span>
+            <h2>Phát quang Đỏ Y₂O₃:Eu³⁺ & Laser Nd:YAG</h2>
+            <p class="section-sub">
+              Điều chỉnh cường độ năng lượng kích thích (tia UV / chùm electron / đèn bơm) để quan sát sự phát xạ ánh sáng đỏ <strong>611 nm</strong> của bột huỳnh quang Yttrium hoặc chùm tia Laser <strong>1064 nm</strong>.
+            </p>
+          </div>
+
+          <div class="seg-group">
+            <button type="button" class="ctrl-btn active" id="sim-mode-phosphor">Huỳnh quang Y₂O₃:Eu³⁺ (611 nm)</button>
+            <button type="button" class="ctrl-btn" id="sim-mode-laser">Tinh thể Laser Nd:YAG (1064 nm)</button>
+          </div>
+        </div>
+
+        <div class="sim-grid">
+          <div class="phosphor-stage">
+            <div class="laser-beam" id="laser-beam"></div>
+            <div class="emitter-core" id="emitter-core">
+              <span style="font-family:var(--font-mono); font-weight:800; font-size:1.1rem; color:#fff" id="core-formula">Y₂O₃:Eu³⁺</span>
+              <span style="font-family:var(--font-mono); font-size:0.72rem; color:#cbd5e1; margin-top:4px" id="core-wave">λ = 611 nm</span>
+            </div>
+            <div style="margin-top:1.1rem; font-family:var(--font-mono); font-size:0.78rem; color:#94a3b8; z-index:2" id="sim-status-text">
+              Trạng thái: Phát quang đỏ rực (65% công suất)
+            </div>
+          </div>
+
+          <div class="slider-wrap">
+            <div>
+              <div style="display:flex; justify-content:space-between; font-size:0.85rem; margin-bottom:0.45rem">
+                <span style="color:#cbd5e1; font-weight:600" id="slider-label">Cường độ kích thích UV / Chùm điện tử:</span>
+                <strong style="font-family:var(--font-mono); color:var(--accent-ruby)" id="power-val">65%</strong>
+              </div>
+              <input type="range" id="excitation-slider" min="0" max="100" value="65" aria-label="Điều chỉnh cường độ kích thích">
+              <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.72rem; color:#64748b; margin-top:0.25rem">
+                <span>0% (Tắt kích thích)</span>
+                <span>50% (Tiêu chuẩn)</span>
+                <span>100% (Cực đại)</span>
+              </div>
+            </div>
+
+            <div class="shell-info-box" id="sim-explanation" style="font-size:0.84rem; line-height:1.55">
+              <strong style="color:#fb7185">Cơ chế phát quang đỏ Y₂O₃:Eu³⁺:</strong> Mạng tinh thể Yttrium Oxide (Y₂O₃) đóng vai trò vật chủ truyền năng lượng kích thích cho ion Europium (Eu³⁺). Sự chuyển dời mức năng lượng <code>⁵D₀ → ⁷F₂</code> của Eu³⁺ phát ra vạch quang phổ đỏ thuần khiết ở bước sóng <strong>611 nm</strong>, quyết định độ rực rỡ của màu đỏ trên màn hình và đèn LED trắng.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TÍNH CHẤT VẬT LÝ & HÓA HỌC NỔI BẬT -->
+    <section id="tinh-chat">
+      <span class="section-eyebrow">Đặc trưng khoa học</span>
+      <h2>Tính chất Vật lý & Hóa học Nổi bật</h2>
+      <p class="section-sub" style="margin-bottom:1.5rem">
+        Dù mang tên gọi thuộc nhóm "đất hiếm", Yttrium phổ biến gấp gần 400 lần bạc trong vỏ Trái Đất và sở hữu nhiều đặc tính vật liệu xuất sắc.
+      </p>
+
+      <div class="cards-3">
+        <div class="info-card">
+          <span class="badge-chip" style="background:var(--accent-silver-soft); color:var(--accent-silver)">Vật lý & Nhiệt học</span>
+          <h3>Cấu trúc HCP & Dẫn nhiệt ổn định</h3>
+          <p>
+            Yttrium có màu trắng bạc ánh kim, cấu trúc tinh thể <strong>lục giác xếp chặt (HCP)</strong> ở nhiệt độ phòng và chuyển sang lập phương tâm khối (BCC) ở 1.478 °C. Kim loại này có tiết diện bắt neutron nhiệt khá thấp (1,28 barn) và độ dẫn nhiệt đạt <strong>17,2 W/(m·K)</strong>.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <span class="badge-chip" style="background:var(--accent-ruby-soft); color:#fb7185">Hóa học & Thụ động hóa</span>
+          <h3>Lớp màng oxit Y₂O₃ bảo vệ</h3>
+          <p>
+            Trong không khí, Yttrium tương đối bền nhờ tự tạo lớp màng oxit thụ động <code style="color:#fda4af">Y₂O₃</code> mỏng ngăn cản oxy hóa sâu. Tuy nhiên, khi ở dạng bột mịn hoặc nung nóng trên 400 °C, nó cháy sáng tạo thành Yttrium(III) oxide có điểm nóng chảy lên tới <strong>2.425 °C</strong>.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <span class="badge-chip" style="background:rgba(16,185,129,0.15); color:#34d399">Vật lý lượng tử</span>
+          <h3>Siêu dẫn nhiệt độ cao YBCO (92 K)</h3>
+          <p>
+            Khi kết hợp với Barium và Đồng tạo thành hợp chất gốm <code style="color:#6ee7b7">YBa₂Cu₃O₇</code> (YBCO), vật liệu trở thành <strong>chất siêu dẫn ở 92 K (-181 °C)</strong> — cao hơn điểm sôi của nitơ lỏng (77 K), mở ra kỷ nguyên ứng dụng siêu dẫn chi phí thấp mà không cần heli lỏng đắt đỏ.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. ỨNG DỤNG THỰC TIỄN (CÓ BỘ LỌC DANH MỤC) -->
+    <section id="ung-dung">
+      <div class="panel-header" style="margin-bottom:0">
+        <div>
+          <span class="section-eyebrow">Công nghệ mũi nhọn</span>
+          <h2>Ứng dụng Thực tiễn của Yttrium</h2>
+          <p class="section-sub">Lọc theo từng lĩnh vực để khám phá vai trò không thể thay thế của nguyên tố số 39.</p>
+        </div>
+
+        <div class="filter-bar" id="app-filters">
+          <button type="button" class="filter-btn active" data-filter="all">Tất cả (5)</button>
+          <button type="button" class="filter-btn" data-filter="optics">Quang học & Màn hình</button>
+          <button type="button" class="filter-btn" data-filter="energy">Siêu dẫn & Năng lượng</button>
+          <button type="button" class="filter-btn" data-filter="medical">Y học & Vật liệu</button>
+        </div>
+      </div>
+
+      <div class="apps-grid" id="apps-grid">
+        <article class="app-card" data-cat="optics">
+          <div>
+            <span class="badge-chip" style="background:var(--accent-ruby-soft); color:#fb7185; margin-bottom:0.6rem">Quang học & Màn hình • Y₂O₃:Eu³⁺</span>
+            <h3 style="color:#fff; font-size:1.1rem; margin-bottom:0.45rem">Bột huỳnh quang đỏ cho LED & Màn hình</h3>
+            <p style="font-size:0.88rem; color:#cbd5e1">
+              Yttrium Oxide pha tạp Europium (<strong>Y₂O₃:Eu³⁺</strong>) và Yttrium Aluminum Garnet pha tạp Cerium (<strong>YAG:Ce</strong>) là thành phần cốt lõi chuyển đổi ánh sáng xanh thành ánh sáng trắng ấm trong đèn LED hiện đại và tái tạo sắc đỏ chuẩn xác trên màn hình.
+            </p>
+          </div>
+          <div class="app-foot">Hiệu suất lượng tử đạt trên 90%, bền nhiệt và không suy giảm màu theo thời gian.</div>
+        </article>
+
+        <article class="app-card" data-cat="optics">
+          <div>
+            <span class="badge-chip" style="background:var(--accent-silver-soft); color:var(--accent-silver); margin-bottom:0.6rem">Công nghệ Laser • Y₃Al₅O₁₂</span>
+            <h3 style="color:#fff; font-size:1.1rem; margin-bottom:0.45rem">Tinh thể Laser thể rắn Nd:YAG</h3>
+            <p style="font-size:0.88rem; color:#cbd5e1">
+              Tinh thể tổng hợp <strong>Yttrium Aluminum Garnet (YAG)</strong> pha tạp Neodymium tạo ra chùm laser hồng ngoại 1064 nm công suất cực lớn. Thiết bị này được ứng dụng rộng rãi trong cắt hàn kim loại chính xác, phẫu thuật mắt LASIK, thẩm mỹ da liễu và đo khoảng cách vệ tinh.
+            </p>
+          </div>
+          <div class="app-foot">Ngoài ra, YIG (Yttrium Iron Garnet) còn là bộ lọc vi sóng chuẩn trong radar và viễn thông.</div>
+        </article>
+
+        <article class="app-card" data-cat="energy">
+          <div>
+            <span class="badge-chip" style="background:rgba(16,185,129,0.15); color:#34d399; margin-bottom:0.6rem">Siêu dẫn & Năng lượng • YBCO</span>
+            <h3 style="color:#fff; font-size:1.1rem; margin-bottom:0.45rem">Cáp siêu dẫn nhiệt độ cao YBa₂Cu₃O₇</h3>
+            <p style="font-size:0.88rem; color:#cbd5e1">
+              Được phát hiện năm 1987, <strong>YBCO</strong> là vật liệu đầu tiên phá vỡ rào cản nhiệt độ 77 K của nitơ lỏng. Cáp siêu dẫn thế hệ 2 phủ YBCO giúp truyền tải dòng điện mật độ gấp trăm lần dây đồng mà không tổn hao nhiệt, dùng cho tàu đệm từ và lò phản ứng nhiệt hạch.
+            </p>
+          </div>
+          <div class="app-foot">Giúp giảm chi phí làm lạnh hệ thống siêu dẫn hàng chục lần so với dùng heli lỏng.</div>
+        </article>
+
+        <article class="app-card" data-cat="medical">
+          <div>
+            <span class="badge-chip" style="background:rgba(244,63,94,0.18); color:#fda4af; margin-bottom:0.6rem">Y học hạt nhân • Đồng vị ⁹⁰Y</span>
+            <h3 style="color:#fff; font-size:1.1rem; margin-bottom:0.45rem">Xạ trị vi cầu Yttrium-90 điều trị ung thư gan</h3>
+            <p style="font-size:0.88rem; color:#cbd5e1">
+              Đồng vị phóng xạ nhân tạo <strong>Yttrium-90 (⁹⁰Y)</strong> phát tia beta năng lượng cao với tầm xuyên thấu chỉ khoảng 2,5–11 mm trong mô mềm và chu kỳ bán rã 64 giờ. Hàng triệu hạt vi cầu thủy tinh chứa ⁹⁰Y được bơm trực tiếp vào động mạch nuôi khối u gan để tiêu diệt tế bào ung thư mà bảo toàn mô lành.
+            </p>
+          </div>
+          <div class="app-foot">Phương pháp xạ trị chọn lọc trong gan (SIRT) mang lại hiệu quả cao cho bệnh nhân ung thư biểu mô tế bào gan.</div>
+        </article>
+
+        <article class="app-card" data-cat="medical energy">
+          <div>
+            <span class="badge-chip" style="background:rgba(251,191,36,0.15); color:#fbbf24; margin-bottom:0.6rem">Vật liệu kỹ thuật cao • YSZ</span>
+            <h3 style="color:#fff; font-size:1.1rem; margin-bottom:0.45rem">Gốm Zirconia ổn định Yttria (YSZ)</h3>
+            <p style="font-size:0.88rem; color:#cbd5e1">
+              Việc pha thêm 3–8% mol <code style="color:#fde68a">Y₂O₃</code> giúp ổn định cấu trúc tinh thể của Zirconium Dioxide ở nhiệt độ phòng. Vật liệu <strong>YSZ</strong> được dùng làm lớp phủ cách nhiệt cánh tuabin động cơ phản lực, chất điện phân rắn trong pin nhiên liệu SOFC, cảm biến oxy ô tô và mão răng sứ siêu bền.
+            </p>
+          </div>
+          <div class="app-foot">Yttrium cũng được thêm vào hợp kim nhôm và magie để tăng độ bền và khả năng chịu nhiệt.</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. LỊCH SỬ KHÁM PHÁ GẮN VỚI NGÔI LÀNG YTTERBY -->
+    <section id="lich-su">
+      <span class="section-eyebrow">Di sản lịch sử hóa học</span>
+      <h2>Ngôi làng Ytterby & Hành trình Khám phá Yttrium</h2>
+      <p class="section-sub">
+        Không có nơi nào trên Trái Đất gắn liền với bảng tuần hoàn như ngôi làng nhỏ <strong>Ytterby</strong> trên đảo Resarö (Thụy Điển) — cái nôi đặt tên cho tới 4 nguyên tố: <em>Yttrium (Y), Ytterbium (Yb), Terbium (Tb) và Erbium (Er)</em>.
+      </p>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-dot"></span>
+          <div class="tl-year">Năm 1787 • Carl Axel Arrhenius</div>
+          <h3 style="color:#fff; font-size:1.05rem; margin:0.25rem 0 0.4rem">Viên đá đen bí ẩn tại mỏ đá Ytterby</h3>
+          <p style="font-size:0.88rem; color:#cbd5e1">
+            Trung úy quân đội kiêm nhà khoáng vật học nghiệp dư người Thụy Điển <strong>Carl Axel Arrhenius</strong> tình cờ tìm thấy một khoáng vật màu đen nặng bất thường trong mỏ khai thác fenspat gần làng <strong>Ytterby</strong>. Ông đặt tên cho mẫu đá mới này là <em>ytterbite</em> (sau này được đổi thành <em>gadolinite</em>).
+          </p>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-dot" style="background:var(--accent-silver)"></span>
+          <div class="tl-year">Năm 1794 • Johan Gadolin</div>
+          <h3 style="color:#fff; font-size:1.05rem; margin:0.25rem 0 0.4rem">Phát hiện nguyên tố đất hiếm đầu tiên trong lịch sử</h3>
+          <p style="font-size:0.88rem; color:#cbd5e1">
+            Nhà hóa học Phần Lan <strong>Johan Gadolin</strong> tiến hành phân tích mẫu khoáng vật của Arrhenius và phát hiện tới 38% khối lượng của nó là một loại "đất" (oxit) hoàn toàn mới chưa từng được ghi nhận. Năm 1797, Anders Gustaf Ekeberg đặt tên oxit này là <strong>yttria</strong> (<code style="color:#38bdf8">Y₂O₃</code>), đánh dấu sự khởi đầu của hóa học các nguyên tố đất hiếm.
+          </p>
+        </div>
+
+        <div class="tl-item">
+          <span class="tl-dot" style="background:#34d399"></span>
+          <div class="tl-year">Năm 1828 • Friedrich Wöhler</div>
+          <h3 style="color:#fff; font-size:1.05rem; margin:0.25rem 0 0.4rem">Cô lập thành công kim loại Yttrium</h3>
+          <p style="font-size:0.88rem; color:#cbd5e1">
+            Nhà hóa học người Đức <strong>Friedrich Wöhler</strong> đã lần đầu tiên điều chế được kim loại Yttrium ở dạng bột màu xám đậm bằng cách khử khan Yttrium(III) chloride (<code style="color:#6ee7b7">YCl₃</code>) với kim loại Kali. Đến năm 1953, Frank Spedding mới sản xuất được Yttrium siêu tinh khiết bằng phương pháp trao đổi ion.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div><strong style="color:var(--accent-ruby); font-family:var(--font-mono)">Y • 39</strong> — Bách khoa Khoa học Nguyên tố Hóa học</div>
+      <div>Cấu hình [Kr] 4d¹ 5s² • Dữ liệu chuẩn hóa IUPAC • Tối ưu hóa HTML5 thuần túy</div>
+    </div>
+  </footer>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  // 1. Điều khiển menu Mobile
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileNav = document.getElementById('mobile-nav');
+  if (menuBtn && mobileNav) {
+    menuBtn.addEventListener('click', () => mobileNav.classList.toggle('open'));
+    mobileNav.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => mobileNav.classList.remove('open'));
+    });
+  }
+
+  // 2. Mô hình Nguyên tử Yttrium (89Y - Z = 39) trên HTML5 Canvas
+  const canvas = document.getElementById('y-atom-canvas');
+  if (canvas) {
+    const ctx = canvas.getContext('2d');
+    const btn3d = document.getElementById('btn-3d');
+    const btn2d = document.getElementById('btn-2d');
+    const btnPlay = document.getElementById('btn-play');
+    const btnReset = document.getElementById('btn-reset');
+    const zoomInBtn = document.getElementById('zoom-in');
+    const zoomOutBtn = document.getElementById('zoom-out');
+    const modeBadge = document.getElementById('mode-badge');
+    const shellBtns = document.querySelectorAll('.shell-btn');
+    const btnAllShells = document.getElementById('btn-all-shells');
+    const shellDetail = document.getElementById('shell-detail');
+
+    // 5 lớp vỏ của Yttrium: K(2), L(8), M(18), N(9), O(2)
+    const yShells = [
+      { name: 'K (n = 1)', short: 'K', sub: '1s²', count: 2, r: 44, speed: 0.028, color: '#38bdf8', tiltX: 0.42, tiltZ: 0.22, desc: 'Lớp K trong cùng bão hòa với 2 electron ở phân lớp 1s².' },
+      { name: 'L (n = 2)', short: 'L', sub: '2s² 2p⁶', count: 8, r: 74, speed: -0.020, color: '#818cf8', tiltX: -0.52, tiltZ: 0.62, desc: 'Lớp L bão hòa với 8 electron (2s² 2p⁶), tạo lớp vỏ lõi ổn định.' },
+      { name: 'M (n = 3)', short: 'M', sub: '3s² 3p⁶ 3d¹⁰', count: 18, r: 108, speed: 0.015, color: '#c084fc', tiltX: 0.70, tiltZ: -0.45, desc: 'Lớp M lấp đầy tối đa 18 electron trên các phân lớp 3s, 3p và 3d.' },
+      { name: 'N (n = 4)', short: 'N', sub: '4s² 4p⁶ 4d¹', count: 9, r: 142, speed: -0.011, color: '#fb7185', tiltX: -0.38, tiltZ: -0.76, desc: 'Lớp N gồm 9 electron (4s² 4p⁶ 4d¹), đánh dấu sự xuất hiện electron đầu tiên ở phân lớp 4d.' },
+      { name: 'O (n = 5)', short: 'O', sub: '5s²', count: 2, r: 174, speed: 0.0085, color: '#fbbf24', tiltX: 0.25, tiltZ: 0.34, desc: 'Lớp O ngoài cùng có 2 electron (5s²), kết hợp với 1e ở 4d¹ tạo hóa trị +3 duy nhất.' }
+    ];
+
+    // Cụm hạt nhân 89Y (39 Proton + 50 Neutron)
+    const nucleons = [];
+    const totalN = 89;
+    for (let i = 0; i < totalN; i++) {
+      const phi = Math.acos(1 - 2 * (i + 0.5) / totalN);
+      const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+      const lr = 4.5 + (i % 4) * 3.5;
+      nucleons.push({
+        x: lr * Math.sin(phi) * Math.cos(theta),
+        y: lr * Math.sin(phi) * Math.sin(theta),
+        z: lr * Math.cos(phi),
+        isProton: i < 39
+      });
+    }
+
+    let is3D = true;
+    let isPlaying = true;
+    let selectedShell = null;
+    let rotX = 0.26;
+    let rotY = -0.34;
+    let zoom = 1.0;
+    let dragging = false;
+    let prevX = 0;
+    let prevY = 0;
+    let tick = 0;
+
+    function resizeCanvas() {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function project(x, y, z, cx, cy, scale) {
+      const cosY = Math.cos(rotY), sinY = Math.sin(rotY);
+      const x1 = x * cosY - z * sinY;
+      const z1 = z * cosY + x * sinY;
+
+      const cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+      const y2 = y * cosX - z1 * sinX;
+      const z2 = z1 * cosX + y * sinX;
+
+      const fov = 650;
+      const p = fov / (fov + z2);
+      return { px: cx + x1 * scale * p, py: cy + y2 * scale * p, pz: z2, s: p * scale };
+    }
+
+    function orbit3D(r, angle, tX, tZ) {
+      const x = Math.cos(angle) * r;
+      const z = Math.sin(angle) * r;
+      const y1 = -z * Math.sin(tX);
+      const z1 = z * Math.cos(tX);
+      const x2 = x * Math.cos(tZ) - y1 * Math.sin(tZ);
+      const y2 = y1 * Math.cos(tZ) + x * Math.sin(tZ);
+      return { x: x2, y: y2, z: z1 };
+    }
+
+    function render() {
+      const w = canvas.clientWidth;
+      const h = canvas.clientHeight;
+      const cx = w / 2;
+      const cy = h / 2;
+      const baseScale = (Math.min(w, h) / 410) * zoom;
+
+      ctx.clearRect(0, 0, w, h);
+
+      // Hào quang hạt nhân
+      const grad = ctx.createRadialGradient(cx, cy, 4, cx, cy, 88 * baseScale);
+      grad.addColorStop(0, 'rgba(244, 63, 94, 0.24)');
+      grad.addColorStop(0.55, 'rgba(56, 189, 248, 0.08)');
+      grad.addColorStop(1, 'rgba(6, 10, 20, 0)');
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, 88 * baseScale, 0, Math.PI * 2);
+      ctx.fill();
+
+      if (isPlaying) tick += 1;
+
+      const queue = [];
+
+      nucleons.forEach(n => {
+        const pt = is3D
+          ? project(n.x, n.y, n.z, cx, cy, baseScale)
+          : { px: cx + n.x * baseScale * 0.9, py: cy + n.y * baseScale * 0.9, pz: n.z, s: baseScale };
+        queue.push({ kind: 'n', pz: pt.pz, px: pt.px, py: pt.py, r: Math.max(2.3, 3.4 * pt.s), p: n.isProton });
+      });
+
+      yShells.forEach((sh, idx) => {
+        const dimmed = selectedShell !== null && selectedShell !== idx;
+        const focused = selectedShell === idx;
+
+        ctx.save();
+        ctx.beginPath();
+        for (let s = 0; s <= 90; s++) {
+          const th = (s / 90) * Math.PI * 2;
+          let pt;
+          if (is3D) {
+            const p3 = orbit3D(sh.r, th, sh.tiltX, sh.tiltZ);
+            pt = project(p3.x, p3.y, p3.z, cx, cy, baseScale);
+          } else {
+            pt = { px: cx + Math.cos(th) * sh.r * baseScale, py: cy + Math.sin(th) * sh.r * baseScale };
+          }
+          if (s === 0) ctx.moveTo(pt.px, pt.py);
+          else ctx.lineTo(pt.px, pt.py);
+        }
+        ctx.strokeStyle = sh.color;
+        ctx.globalAlpha = dimmed ? 0.14 : (focused ? 0.9 : 0.36);
+        ctx.lineWidth = focused ? 2.2 : 1.2;
+        ctx.stroke();
+        ctx.restore();
+
+        if (!is3D) {
+          ctx.save();
+          ctx.font = '700 11px monospace';
+          ctx.fillStyle = sh.color;
+          ctx.globalAlpha = dimmed ? 0.25 : 0.9;
+          ctx.fillText(sh.short, cx - 4, cy - sh.r * baseScale - 5);
+          ctx.restore();
+        }
+
+        for (let e = 0; e < sh.count; e++) {
+          const ang = (e / sh.count) * Math.PI * 2 + tick * sh.speed;
+          let pt;
+          if (is3D) {
+            const p3 = orbit3D(sh.r, ang, sh.tiltX, sh.tiltZ);
+            pt = project(p3.x, p3.y, p3.z, cx, cy, baseScale);
+          } else {
+            pt = { px: cx + Math.cos(ang) * sh.r * baseScale, py: cy + Math.sin(ang) * sh.r * baseScale, pz: 15, s: baseScale };
+          }
+          const alpha = dimmed ? 0.18 : (is3D ? Math.max(0.38, Math.min(1, 0.8 - pt.pz / 420)) : 1);
+          queue.push({ kind: 'e', pz: pt.pz, px: pt.px, py: pt.py, r: Math.max(2.6, (focused ? 4.7 : 3.7) * pt.s), color: sh.color, alpha, focused });
+        }
+      });
+
+      queue.sort((a, b) => b.pz - a.pz);
+
+      queue.forEach(item => {
+        ctx.save();
+        if (item.kind === 'n') {
+          ctx.beginPath();
+          ctx.arc(item.px, item.py, item.r, 0, Math.PI * 2);
+          ctx.fillStyle = item.p ? '#f43f5e' : '#38bdf8';
+          ctx.fill();
+          ctx.strokeStyle = 'rgba(6, 10, 20, 0.7)';
+          ctx.lineWidth = 0.75;
+          ctx.stroke();
+        } else {
+          ctx.globalAlpha = item.alpha;
+          ctx.shadowColor = item.color;
+          ctx.shadowBlur = item.focused ? 13 : 7;
+          ctx.beginPath();
+          ctx.arc(item.px, item.py, item.r, 0, Math.PI * 2);
+          ctx.fillStyle = item.color;
+          ctx.fill();
+
+          ctx.beginPath();
+          ctx.arc(item.px, item.py, item.r * 0.44, 0, Math.PI * 2);
+          ctx.fillStyle = '#ffffff';
+          ctx.fill();
+        }
+        ctx.restore();
+      });
+
+      requestAnimationFrame(render);
+    }
+    requestAnimationFrame(render);
+
+    // Xoay & thu phóng
+    canvas.addEventListener('mousedown', e => { dragging = true; prevX = e.clientX; prevY = e.clientY; });
+    window.addEventListener('mousemove', e => {
+      if (!dragging || !is3D) return;
+      rotY += (e.clientX - prevX) * 0.008;
+      rotX = Math.max(-1.5, Math.min(1.5, rotX + (e.clientY - prevY) * 0.008));
+      prevX = e.clientX; prevY = e.clientY;
+    });
+    window.addEventListener('mouseup', () => { dragging = false; });
+
+    canvas.addEventListener('touchstart', e => {
+      if (e.touches.length === 1) { dragging = true; prevX = e.touches[0].clientX; prevY = e.touches[0].clientY; }
+    }, { passive: true });
+    canvas.addEventListener('touchmove', e => {
+      if (!dragging || !is3D || e.touches.length !== 1) return;
+      rotY += (e.touches[0].clientX - prevX) * 0.009;
+      rotX = Math.max(-1.5, Math.min(1.5, rotX + (e.touches[0].clientY - prevY) * 0.009));
+      prevX = e.touches[0].clientX; prevY = e.touches[0].clientY;
+    }, { passive: true });
+    canvas.addEventListener('touchend', () => { dragging = false; });
+
+    canvas.addEventListener('wheel', e => {
+      e.preventDefault();
+      zoom = Math.max(0.65, Math.min(1.85, zoom + (e.deltaY > 0 ? -0.08 : 0.08)));
+    }, { passive: false });
+
+    zoomInBtn.addEventListener('click', () => { zoom = Math.min(1.85, zoom + 0.15); });
+    zoomOutBtn.addEventListener('click', () => { zoom = Math.max(0.65, zoom - 0.15); });
+
+    btn3d.addEventListener('click', () => {
+      is3D = true;
+      btn3d.classList.add('active'); btn2d.classList.remove('active');
+      modeBadge.textContent = 'Quỹ đạo 3D • Kéo để xoay';
+    });
+
+    btn2d.addEventListener('click', () => {
+      is3D = false;
+      btn2d.classList.add('active'); btn3d.classList.remove('active');
+      modeBadge.textContent = 'Sơ đồ Bohr 2D • Mặt phẳng';
+    });
+
+    btnPlay.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      btnPlay.textContent = isPlaying ? '⏸ Tạm dừng' : '▶ Tiếp tục';
+    });
+
+    function clearShells() {
+      selectedShell = null;
+      shellBtns.forEach(b => b.classList.remove('selected'));
+      shellDetail.innerHTML = '<strong style="color:#fb7185">Hóa trị đặc trưng +3:</strong> Yttrium dễ dàng nhường 3 electron hóa trị (2e ở <code>5s²</code> và 1e ở <code>4d¹</code>) để tạo ion <strong>Y³⁺</strong> bền vững. Nhấp từng lớp K, L, M, N, O để làm nổi bật quỹ đạo.';
+    }
+
+    btnReset.addEventListener('click', () => {
+      rotX = 0.26; rotY = -0.34; zoom = 1.0;
+      clearShells();
+    });
+
+    btnAllShells.addEventListener('click', clearShells);
+
+    shellBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = parseInt(btn.getAttribute('data-shell'), 10);
+        if (selectedShell === idx) { clearShells(); return; }
+        selectedShell = idx;
+        shellBtns.forEach(b => b.classList.remove('selected'));
+        btn.classList.add('selected');
+        const info = yShells[idx];
+        shellDetail.innerHTML = `<strong style="color:${info.color}">Lớp ${info.name} (${info.sub} — ${info.count}e⁻):</strong> ${info.desc}`;
+      });
+    });
+  }
+
+  // 3. Trình mô phỏng Phát quang đỏ Y2O3:Eu3+ & Laser Nd:YAG
+  const simPhosphorBtn = document.getElementById('sim-mode-phosphor');
+  const simLaserBtn = document.getElementById('sim-mode-laser');
+  const slider = document.getElementById('excitation-slider');
+  const powerVal = document.getElementById('power-val');
+  const emitterCore = document.getElementById('emitter-core');
+  const laserBeam = document.getElementById('laser-beam');
+  const coreFormula = document.getElementById('core-formula');
+  const coreWave = document.getElementById('core-wave');
+  const statusText = document.getElementById('sim-status-text');
+  const sliderLabel = document.getElementById('slider-label');
+  const simExplanation = document.getElementById('sim-explanation');
+
+  let simMode = 'phosphor'; // 'phosphor' hoặc 'laser'
+
+  function updateSimulator() {
+    const val = parseInt(slider.value, 10);
+    const ratio = val / 100;
+    powerVal.textContent = `${val}%`;
+
+    if (simMode === 'phosphor') {
+      laserBeam.style.opacity = '0';
+      if (val === 0) {
+        emitterCore.style.background = 'radial-gradient(circle, #334155 0%, #0f172a 75%)';
+        emitterCore.style.boxShadow = 'none';
+        statusText.textContent = 'Trạng thái: Bột trắng Y₂O₃:Eu³⁺ chưa kích thích';
+      } else {
+        const glowSize = Math.round(15 + ratio * 55);
+        const alpha = (0.25 + ratio * 0.75).toFixed(2);
+        emitterCore.style.background = `radial-gradient(circle, rgba(254, 205, 211, ${alpha}) 0%, rgba(244, 63, 94, ${alpha}) 55%, #4c0519 100%)`;
+        emitterCore.style.boxShadow = `0 0 ${glowSize}px rgba(244, 63, 94, ${alpha}), 0 0 ${glowSize * 1.8}px rgba(225, 29, 72, ${ratio * 0.6})`;
+        statusText.textContent = `Trạng thái: Phát quang đỏ ruby rực rỡ (${val}% cường độ)`;
+      }
+    } else {
+      // Chế độ tinh thể Laser Nd:YAG
+      if (val < 20) {
+        laserBeam.style.opacity = '0';
+        emitterCore.style.background = 'radial-gradient(circle, #38bdf8 0%, #0f172a 80%)';
+        emitterCore.style.boxShadow = '0 0 12px rgba(56, 189, 248, 0.25)';
+        statusText.textContent = `Trạng thái: Dưới ngưỡng phát laser (cần ≥ 20% năng lượng bơm)`;
+      } else {
+        const beamH = 2 + ratio * 5;
+        laserBeam.style.height = `${beamH}px`;
+        laserBeam.style.opacity = (0.45 + ratio * 0.55).toFixed(2);
+        laserBeam.style.background = 'linear-gradient(90deg, transparent, #38bdf8, #f43f5e, #38bdf8, transparent)';
+        laserBeam.style.boxShadow = `0 0 ${12 + ratio * 24}px #f43f5e`;
+        emitterCore.style.background = 'radial-gradient(circle, #e0f2fe 0%, #0284c7 60%, #082f49 100%)';
+        emitterCore.style.boxShadow = `0 0 ${18 + ratio * 35}px rgba(56, 189, 248, 0.75)`;
+        statusText.textContent = `Trạng thái: Phát xung Laser Nd:YAG ổn định (${val}% công suất)`;
+      }
+    }
+  }
+
+  if (slider) {
+    slider.addEventListener('input', updateSimulator);
+
+    simPhosphorBtn.addEventListener('click', () => {
+      simMode = 'phosphor';
+      simPhosphorBtn.classList.add('active');
+      simLaserBtn.classList.remove('active');
+      coreFormula.textContent = 'Y₂O₃:Eu³⁺';
+      coreWave.textContent = 'λ = 611 nm';
+      sliderLabel.textContent = 'Cường độ kích thích UV / Chùm điện tử:';
+      simExplanation.innerHTML = '<strong style="color:#fb7185">Cơ chế phát quang đỏ Y₂O₃:Eu³⁺:</strong> Mạng tinh thể Yttrium Oxide (Y₂O₃) đóng vai trò vật chủ truyền năng lượng kích thích cho ion Europium (Eu³⁺). Sự chuyển dời mức năng lượng <code>⁵D₀ → ⁷F₂</code> của Eu³⁺ phát ra vạch quang phổ đỏ thuần khiết ở bước sóng <strong>611 nm</strong>, quyết định độ rực rỡ của màu đỏ trên màn hình và đèn LED trắng.';
+      updateSimulator();
+    });
+
+    simLaserBtn.addEventListener('click', () => {
+      simMode = 'laser';
+      simLaserBtn.classList.add('active');
+      simPhosphorBtn.classList.remove('active');
+      coreFormula.textContent = 'Nd:YAG';
+      coreWave.textContent = 'λ = 1064 nm';
+      sliderLabel.textContent = 'Năng lượng đèn bơm quang học (Optical Pump):';
+      simExplanation.innerHTML = '<strong style="color:#38bdf8">Cơ chế Laser thể rắn Nd:YAG:</strong> Tinh thể Yttrium Aluminum Garnet (<code>Y₃Al₅O₁₂</code>) pha tạp ~1% ion Neodymium (Nd³⁺) hấp thụ ánh sáng bơm và khuếch đại bức xạ cưỡng bức ở bước sóng <strong>1064 nm</strong> (hồng ngoại gần), tạo chùm tia laser hội tụ năng lượng cực cao dùng trong y khoa và cơ khí chính xác.';
+      updateSimulator();
+    });
+
+    updateSimulator();
+  }
+
+  // 4. Bộ lọc danh mục Ứng dụng Thực tiễn
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const appCards = document.querySelectorAll('.app-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.getAttribute('data-filter');
+
+      appCards.forEach(card => {
+        const cats = card.getAttribute('data-cat') || '';
+        if (filter === 'all' || cats.includes(filter)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    });
+  });
+});
+</script>
+</body>
+</html>
